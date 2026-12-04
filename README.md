@@ -29,7 +29,8 @@ La descentralización permite reparar, actualizar y atender fallas sin afectar t
 
 ## 🗺️ Arquitectura
 
-![alt text](<topologia red.drawio-1.png>)
+<img width="1482" height="853" alt="topologia red drawio" src="https://github.com/user-attachments/assets/750ffe7b-524a-4fea-ba22-82bba56b54fd" />
+
 
 El laboratorio usa **15 máquinas virtuales** repartidas en **3 PCs con Hyper-V**, conectados a un **switch administrable con VLAN 802.1Q** (un cable por PC). Las sedes de Cali y Guapi se representan como zonas de usuarios aisladas por pfSense.
 
