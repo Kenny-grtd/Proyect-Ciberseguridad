@@ -1,0 +1,1 @@
+host replication replicator 10.10.20.21/32 scram-sha-256
