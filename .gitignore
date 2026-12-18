@@ -4,3 +4,5 @@
 *.ovpn
 .env
 transfer.key
+*.dump
+postgresql.auto.conf
